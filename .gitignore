@@ -1,0 +1,6 @@
+# Puzzle inputs are personal; AoC asks that they not be published
+input.txt
+
+# Odin build output
+*.bin
+*.exe
